@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StrafeLab - Treino de Strafing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <div class="logo">
+            <span>STRAFE</span>LAB
+        </div>
+
+        <div class="menu">
+            <button class="active">⚡ Strafing</button>
+            <button onclick="resetTraining()">↻ Reiniciar</button>
+        </div>
+
+        <div class="settings">
+            <h3>CONFIGURAÇÕES</h3>
+
+            <label>
+                Dificuldade
+                <select id="difficulty">
+                    <option value="easy">Fácil</option>
+                    <option value="normal" selected>Normal</option>
+                    <option value="hard">Difícil</option>
+                </select>
+            </label>
+
+            <label>
+                Tempo
+                <select id="timeSelect">
+                    <option value="30">30 segundos</option>
+                    <option value="60" selected>60 segundos</option>
+                    <option value="120">120 segundos</option>
+                </select>
+            </label>
+        </div>
+    </aside>
+
+    <main>
+        <header>
+            <div>
+                <h1>Treino de <span>Strafing</span></h1>
+                <p>Melhore sua movimentação e troca de direção.</p>
+            </div>
+
+            <button class="start-btn" id="startBtn">
+                INICIAR TREINO
+            </button>
+        </header>
+
+        <section class="stats">
+
+            <div class="stat">
+                <small>SCORE</small>
+                <strong id="score">0</strong>
+            </div>
+
+            <div class="stat">
+                <small>ACERTOS</small>
+                <strong id="hits">0</strong>
+            </div>
+
+            <div class="stat">
+                <small>ERROS</small>
+                <strong id="misses">0</strong>
+            </div>
+
+            <div class="stat">
+                <small>TEMPO</small>
+                <strong id="time">60</strong>
+            </div>
+
+            <div class="stat">
+                <small>STREAK</small>
+                <strong id="streak">0</strong>
+            </div>
+
+        </section>
+
+        <section class="game-container">
+            <canvas id="gameCanvas"></canvas>
+
+            <div class="overlay" id="overlay">
+                <div class="overlay-box">
+                    <div class="cross">+</div>
+                    <h2>PRONTO?</h2>
+                    <p>Clique em iniciar para começar o treino.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <span>STRAFELAB</span>
+            <span>Treino de movimentação</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
